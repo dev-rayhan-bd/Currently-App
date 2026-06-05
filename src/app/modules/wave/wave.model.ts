@@ -10,6 +10,7 @@ const waveSchema = new Schema<TWave>(
     dueDate: { type: Date, required: true },
     files: { type: [String], default: [] },
     totalRipples: { type: Number, default: 0 },
+    rippleDuration: { type: Number, default: 25 },
     completedRipples: { type: Number, default: 0 },
     status: { type: String, enum: ['active', 'completed', 'paused'], default: 'active' },
     source: { type: String, enum: ['manual', 'google-classroom'], default: 'manual' },

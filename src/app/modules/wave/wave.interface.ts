@@ -14,7 +14,7 @@ export interface TWave {
   completedRipples: number;
   status: TWaveStatus;
   source: TWaveSource;
-  
+  rippleDuration: number;
   classroomId?: string; // Google Classroom Sync 
     isOverdue: boolean; 
   isAIRipple: boolean;  

@@ -22,6 +22,7 @@ router.post(
   validateRequest(WaveValidations.createWaveZodSchema),
   WaveControllers.createWave
 );
+router.get('/stats', auth(USER_ROLE.student), WaveControllers.getWaveStats);
 router.post('/manual-setup', auth(USER_ROLE.student), validateRequest(WaveValidations.manualRippleSetupZodSchema), WaveControllers.setupManualRipples);
 router.get('/my-waves', auth(USER_ROLE.student, USER_ROLE.teacher), WaveControllers.getMyWaves);
 router.get(
