@@ -1,0 +1,14 @@
+node_modules
+dist
+.vercel
+
+
+package-lock.json
+pnpm-lock.yaml
+bun.lock
+yarn.lock
+firebase-admin-config.json
+.env
+.vscode/
+*.md 
+!README.md 
